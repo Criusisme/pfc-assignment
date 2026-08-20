@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Navigation
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Linn Thant Soe]
+**Date:** [2026-08-20]
 
 ---
 
